@@ -4,13 +4,13 @@ init = 0
 fin = strlen
 file_path = "dictionary.txt"
 
-words = []
+words = set()
 tokenized_words = []
 with open(file_path, "r", encoding="utf-8") as file:
     for line in file:
         columns = line.strip().split("\t")
         if len(columns) >=2:
-            words.append(columns[1])
+            words.add(columns[1])
 
 while init<strlen:
     test = sentence[init:fin]
